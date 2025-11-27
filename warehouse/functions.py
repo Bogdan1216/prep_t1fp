@@ -38,22 +38,15 @@ def remove_product(name,warehouse):
     returns a new list
     '''
     result=[]
-    found=False
     for product in warehouse:
-        if product["name"]== name:
-            found=True
-        else:
-            result.append(product)
-    if found :
-        return result
-    else:
-        m="The product was not found "
-        return m,warehouse
+        if product["name"]!= name:
+              result.append(product)
+    return result
 
 def list_all(warehosue):
     if not warehosue:
         return "Empty warehouse"
-    return warehosue
+    return warehosue.copy()
 
 def list_total(warehouse):
     total=0

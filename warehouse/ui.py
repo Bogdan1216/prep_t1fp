@@ -37,8 +37,8 @@ def run_ui():
             parts = cmd.split()
             if parts[0] == "add":
                 if len(parts) != 4:
-                    return "ERROR:add <product_name> <item_price> <quantity> "
-                quantity = int(parts[2])
+                    print( "ERROR:add <product_name> <item_price> <quantity> ")
+                quantity = int(parts[3])
                 name = parts[1]
                 price = int(parts[3])
                 warehouse = add_product(name, price, quantity, warehouse)
@@ -47,13 +47,11 @@ def run_ui():
 
                 if len(parts) != 2:
                     print("ERROR: remove <product_name>")
-                    continue
                 name = parts[1]
-                m,warehouse = remove_product(name, warehouse)
+                warehouse = remove_product(name, warehouse)
             elif parts[0] == "list":
                 if len(parts) != 2:
                     print("ERROR: list <all|total>")
-                    continue
                 if parts[1] == "all":
                     show(list_all(warehouse))
                 elif parts[1] == "total":
