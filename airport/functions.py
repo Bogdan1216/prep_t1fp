@@ -1,6 +1,4 @@
 
-
-
 def create_flight(code,duration,departure_city,destination_city):
     '''
     This function creates a new flight

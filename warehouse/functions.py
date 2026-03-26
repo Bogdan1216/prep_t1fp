@@ -16,10 +16,10 @@ def validate_product(price,quantity):
     '''
 
     if  quantity < 0 or not isinstance(quantity,int):
-        raise ValueError("Must be an positive integer ")
+        raise Exception("Must be an positive integer ")
 
     if  price < 0 or not isinstance(price,int):
-        raise ValueError("Must be an positive integer ")
+        raise Exception("Must be an positive integer ")
 
 def add_product(name,price,quantity,warehouse):
     '''
